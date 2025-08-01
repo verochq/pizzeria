@@ -1,4 +1,4 @@
-public class Beef extends ToppingDecorator{	
+public class Beef extends ToppingDecorator {	
 	Pizza pizza;
 
 	public Beef(Pizza pizza) {
@@ -6,13 +6,11 @@ public class Beef extends ToppingDecorator{
 	}
 
 
-	public String getDescription()
-	{
+	public String getDescription() {
 		return pizza.getDescription() + ", Beef";
 	}
 
-	public double cost()
-	{
+	public double cost() {
 		return 9 + pizza.cost();
 	}
 

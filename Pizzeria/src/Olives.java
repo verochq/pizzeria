@@ -1,18 +1,16 @@
-public class Olives extends ToppingDecorator{
+public class Olives extends ToppingDecorator {
 	Pizza pizza;
 
 	public Olives(Pizza pizza) {
 		this.pizza = pizza;
 	}
-	
 
-	public String getDescription()
-	{
+
+	public String getDescription() {
 		return pizza.getDescription() + ", olives";
 	}
 
-	public double cost()
-	{
+	public double cost() {
 		return 1.20 + pizza.cost();
 	}
 

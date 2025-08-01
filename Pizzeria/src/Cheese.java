@@ -1,4 +1,4 @@
-public class Cheese extends ToppingDecorator{
+public class Cheese extends ToppingDecorator {
 	Pizza pizza;
 
 	public Cheese(Pizza pizza) {
@@ -6,13 +6,11 @@ public class Cheese extends ToppingDecorator{
 	}
 
 
-	public String getDescription()
-	{
+	public String getDescription() {
 		return pizza.getDescription() + ", cheese";
 	}
 
-	public double cost()
-	{
+	public double cost() {
 		return 2.20 + pizza.cost();
 	}
 
